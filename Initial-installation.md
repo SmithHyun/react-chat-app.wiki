@@ -15,3 +15,6 @@ Welcome to the react-chat-app wiki!
 
 5. [backend] Mongodb installation for Using MongoDB    
    npm install --save mongodb    
+
+6. Generate "userId" unique key in MongoDB    
+   db.users.ensureIndex({userId: 1},{unique: true});    
