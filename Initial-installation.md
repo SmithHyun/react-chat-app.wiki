@@ -21,5 +21,10 @@ Welcome to the react-chat-app wiki!
 
 7. axios installation    
    npm install axios --save    
+    
+8. [backend] CORS installation    
+   CORS is a node.js package for providing a Connect/Express middleware that can be used to enable CORS with various options.    
+   npm install --save cors    
+
 
 
