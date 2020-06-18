@@ -18,3 +18,8 @@ Welcome to the react-chat-app wiki!
 
 6. Generate "userId" unique key in MongoDB    
    db.users.ensureIndex({userId: 1},{unique: true});    
+
+7. axios installation    
+   npm install axios --save    
+
+
