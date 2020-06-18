@@ -1,0 +1,17 @@
+Welcome to the react-chat-app wiki!
+
+1. Create a project using npx.   
+   npx create-react-app ./react-chat-app
+
+2. Install react-router-dom.    
+   react-chat-app> npm i react-router-dom   
+
+3. Bootstrap installation   
+   npm install --save bootstrap   
+   Ref.: https://create-react-app.dev/docs/adding-bootstrap/   
+
+4. reactstrap installation    
+   npm install --save reactstrap
+
+5. [backend] Mongodb installation for Using MongoDB    
+   npm install --save mongodb    
